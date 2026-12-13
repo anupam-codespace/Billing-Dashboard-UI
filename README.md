@@ -26,10 +26,7 @@
 </p>
 
 </div>
-
 ## Overview
-
-
 Billing Dashboard delivers a streamlined, high-contrast operational console for engineering leads, finance controllers, and administrators. By eliminating distracting color noise in favor of an intentional monochromatic grayscale palette, the interface highlights critical financial metrics, client statuses, and transaction flows with maximum legibility.
 
 The platform provides end-to-end frontend interfaces for tracking executive revenue metrics, inspecting monthly gross billing trends, administering verified client directories with automated avatar generation, reviewing multi-status order lifecycles, and managing regional tenant configurations.
