@@ -36,6 +36,7 @@ export function DataTable<TData, TValue>({
     getPaginationRowModel: getPaginationRowModel(),
   })
 
+  
   return (
     <div>
       <div className="rounded-md border">
