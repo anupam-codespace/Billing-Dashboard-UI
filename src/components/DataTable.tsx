@@ -8,7 +8,6 @@ import {
   useReactTable,
 } from "@tanstack/react-table"
 
-
 import {
   Table,
   TableBody,
@@ -24,7 +23,6 @@ interface DataTableProps<TData, TValue> {
   data: TData[]
 }
 
-
 export function DataTable<TData, TValue>({
   columns,
   data,
@@ -35,7 +33,6 @@ export function DataTable<TData, TValue>({
     getCoreRowModel: getCoreRowModel(),
     getPaginationRowModel: getPaginationRowModel(),
   })
-
   
   return (
     <div>
