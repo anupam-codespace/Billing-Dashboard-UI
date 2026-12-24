@@ -98,6 +98,7 @@ export function DataTable<TData, TValue>({
           onClick={() => table.nextPage()}
           disabled={!table.getCanNextPage()}
         >
+          
           Next
         </Button>
       </div>
