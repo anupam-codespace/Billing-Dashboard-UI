@@ -3,7 +3,9 @@ import React from 'react'
 import { Bar, ResponsiveContainer } from 'recharts'
 import { BarChart as BarGraph, XAxis, YAxis } from 'recharts'
 
+
 type Props = {}
+
 
 const data = [
   {
@@ -56,8 +58,10 @@ const data = [
   }
 ];
 
+
 export default function BarChart({}: Props) {
   return (
+    
     <ResponsiveContainer width={'100%'} height={350}>
         <BarGraph data={data}>
         <XAxis
