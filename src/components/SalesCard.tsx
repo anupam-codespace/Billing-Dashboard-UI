@@ -18,7 +18,6 @@ export default function SalesCard(props: SalesProps) {
                 <div className='text-ellipsis overflow-hidden whitespace-nowrap w-[120px] sm:w-auto text-gray-400'>
                     {props.email}
                 </div>
-                
             </div>
         </section>
         <p>{props.salesAmount}</p>
