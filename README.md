@@ -41,6 +41,7 @@ The application adheres to modern frontend engineering standards with an emphasi
 - **TypeScript 5 Strict Mode**: End-to-end typed interfaces across component props, table column definitions (`ColumnDef<Payment>`, `ColumnDef<Setting>`), metric cards (`CardProps`), and sales records (`SalesProps`).
 - **Deterministic Hydration**: Server-rendered layouts paired with client boundary components (`"use client"`), eliminating hydration mismatches across server and client passes.
 
+
 ### 2. Data Table Subsystem
 - **TanStack Table v8 Core**: Powers both the User Directory and Orders Management modules via headless table logic.
 - **Custom Cell Renderers**: Declarative column definitions support dynamic badge coloring (semantic pill styling for `Pending`, `Processing`, and `Completed` states), rich cell compositions (avatar paired with customer identity), and localized monetary value rendering.
